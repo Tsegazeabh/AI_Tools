@@ -1,0 +1,15 @@
+# This is a template file. Copy this to key.properties and fill in your actual values.
+# DO NOT commit key.properties to version control!
+
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=YOUR_KEY_ALIAS
+storeFile=YOUR_KEYSTORE_PATH
+
+# Example:
+# storePassword=mySecurePassword123
+# keyPassword=mySecurePassword123
+# keyAlias=upload
+# storeFile=C:/path/to/your/keystore.jks
+
+
